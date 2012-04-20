@@ -90,7 +90,7 @@ msgstr "Standaard"
 
 #: ../codepress-admin-columns.php:1193
 msgid "original"
-msgstr ""
+msgstr "origineel"
 
 #: ../codepress-admin-columns.php:1365
 #: ../codepress-admin-columns.php:1376
@@ -288,15 +288,15 @@ msgstr "Auteurs email"
 
 #: ../codepress-admin-columns.php:2217
 msgid "In Reply To"
-msgstr ""
+msgstr "Antwoord op"
 
 #: ../codepress-admin-columns.php:2225
 msgid "Approved"
-msgstr "Geodgekeurd"
+msgstr "Goedgekeurd"
 
 #: ../codepress-admin-columns.php:2231
 msgid "Date GMT"
-msgstr ""
+msgstr "Datum GMT"
 
 #: ../codepress-admin-columns.php:2234
 msgid "Agent"
