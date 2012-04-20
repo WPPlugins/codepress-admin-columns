@@ -2,8 +2,8 @@
 Contributors: codepress, tschutter
 Tags: plugins, wordpress, admin, column, columns, custom columns, custom fields, image, dashboard, sortable, filters, wp-admin
 Requires at least: 3.1
-Tested up to: 3.3-RC1
-Stable tag: 1.2
+Tested up to: 3.3
+Stable tag: 1.2.1
 
 == Description ==
 
@@ -26,6 +26,7 @@ The following custom columns are added:
 * Slug
 * Sticky
 * Word count
+* Number of Attachments
 * Custom Fields
 
 = Custom Fields =
@@ -46,11 +47,13 @@ A nice feature is that it will make some of the new columns support sorting. By 
 * page order
 * slug 
 * page template
+* word count
+* attachment count
 * custom fields ( both meta_value and meta_value_num are supported )
 
 = User Columns =
 
-You can also change the User Columns. The following user column are added:
+You can also change the User Columns. The following user columns are added:
 
 * User ID
 * First name
@@ -62,12 +65,11 @@ You can also change the User Columns. The following user column are added:
 
 Some of the user custom fields that are included: user level, capabilities, admin color, nickname... many more.
 
-
 = Third party plugin support =
 
 It will work nice with other plugins and support their additional custom columns. A few examples of plugins that are supported: WordPress SEO by Yoast (Robots Meta), Post Admin Shortcuts (Pin), WP Show IDs (ID) and User Access Manager (Access).
 
-**Feeback**
+**Feedback**
 
 You can leave any <a href='http://www.codepress.nl/plugins/codepress-admin-columns#feedback'>requests or feedback</a>.
 
@@ -80,7 +82,6 @@ You can leave any <a href='http://www.codepress.nl/plugins/codepress-admin-colum
 1. Upload codepress-admin-columns to the /wp-content/plugins/ directory
 2. Activate Codepress Admin Columns through the 'Plugins' menu in WordPress
 3. Configure the plugin by going to the Admin Column settings that appears under the Settings menu.
-
 
 == Frequently Asked Questions ==
 
@@ -96,6 +97,15 @@ Leave your feedback at http://www.codepress.nl/plugins/codepress-admin-columns#f
 3. Options for the Custom Field Column.
 
 == Changelog ==
+
+= 1.2.1 =
+
+* added word count sorting
+* added attachment count sorting
+* added template name sorting
+* minor styling changes
+* bug fix with sorting by slug
+* bug fix with sorting by attachment
 
 = 1.2 =
 
