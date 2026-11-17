@@ -1,423 +1,222 @@
-=== Codepress Admin Columns ===
-Contributors: codepress, tschutter, davidmosterd
-Donate link: https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZDZRSYLQ4Z76J
-Tags: plugins, wordpress, admin, column, columns, custom columns, custom fields, image, dashboard, sortable, filters, posts, media, users, pages, posttypes, manage columns, wp-admin
-Requires at least: 3.5
-Tested up to: 3.6
-Stable tag: 2.0.2
+=== Admin Columns ===
+Contributors: codepress, tschutter, davidmosterd, engelen, dungengronovius
+Tags: columns, admin columns, custom fields, list table, woocommerce
+Requires at least: 6.2
+Tested up to: 7.1.3
+Requires PHP: 7.4
+Stable tag: 7.1.9
+License: GPLv3
+License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-Customise columns on the administration screens for post(types), pages, media, comments, links and users with an easy to use drag-and-drop interface.
+Take control of your WordPress admin list tables. Add, remove, and reorder columns for posts, users, media, and more - no coding needed. 
 
 == Description ==
 
-Completely customise the columns on the administration screens with a nice drag and drop interface.
+Admin Columns lets you customize and organize the columns displayed in the WordPress admin list tables for posts, pages, users, comments and media.
 
-By default, WordPress only shows a few built-in columns. This plugin will give you many additional columns. You will have full control over all columns for pages, posts, posttypes, media, links, comments and users.
+Instead of the limited default list table, you get to display the information you actually need - like custom fields, featured images, taxonomies, file data and more.
 
-Add or remove columns, change their label, change their width and reorder them.
+Trusted by 100,000+ WordPress sites worldwide.
 
-= Post Types Columns  =
+With a simple drag-and-drop interface you can:
 
-The following custom columns are added:
+* **Add any column** to posts, pages, users, media and comments
+* **Reorder and resize** columns to match your workflow
+* **Choose from 200+ column types** including custom fields, taxonomies and file data
+* **Display rich metadata** such as images, dates, colors and relational fields
+* **Create clean overviews** for even the most complex websites
 
-* Featured Image
-* Excerpt
-* Post Attachments
-* Page Order
-* Page Templates
-* Post Formats
-* Taxonomies
-* ID
-* Slug
-* Sticky
-* Word count
-* Roles
-* Status
-* Number of Attachments
-* Last Modified
-* Comment count
-* Before More Tag Content
-* Custom Fields
+It works for any site from simple blogs to large WooCommerce stores.
 
-= User Columns =
+https://vimeo.com/96885841
 
-You can also change the User Columns. The following user columns are added:
+= Why Admin Columns? =
 
-* User ID
-* First name
-* Last name
-* Url
-* Register date
-* Biographical Info ( description )
-* Number of Posts Types
-* User Custom Fields
+Default WordPress list tables are limited. They often show only the title, author and date.
 
-Some of the user custom fields that are included: user level, capabilities, admin color, nickname... many more.
+Admin Columns turns them into useful management screens that show you what matters.
 
-= Media Columns =
+Examples:
 
-Customise the Media Library Columns. The following media columns are added:
+* See **featured images, custom fields and taxonomies** directly in the post list table
+* Display **media file size, dimensions or EXIF data**
+* View **user metadata and roles** in the users screen
+* Keep track of **large content libraries**
 
-* Media ID
-* File name
-* Height
-* Width
-* Dimensions ( width x height )
-* EXIF and IPTC image data
-* Description, Caption and Alternate tekst
-* Mime-Type
-* Media Custom Fields
-* Filesize
+= Popular use cases =
 
-= Comment Columns =
+Admin Columns is used by developers, agencies and site owners to manage content more efficiently.
 
-A lot more comment colums are added, here are a few examples:
+Common setups:
 
-* Avatar
-* Author IP
-* Agent
-* ID
-* Comment excerpt
-* Comment Meta data
+* Managing **WooCommerce products** with price, SKU or stock columns
+* Displaying **ACF custom fields** in post list tables
+* Organizing **large media libraries**
+* Reviewing **SEO metadata from Yoast**
+* Organizing **custom post types** with the right columns
 
-= Link Columns =
+= Built for developers =
 
-A few examples of added Link columns:
+Admin Columns is open source and built to be extended. Use actions and filters to register custom column types, modify output or integrate with your own plugins.
 
-* ID
-* Target
-* Description
-* Notes
-* Owner
+* Full [hooks and filters reference](https://docs.admincolumns.com/article/15-hooks-and-filters/) for custom integrations
+* Register column configurations in PHP for version-controlled setups
+* Designed to work alongside page builders, custom post type plugins and third-party extensions
 
-= Custom Fields =
+Explore the [developer documentation](https://docs.admincolumns.com/category/75-developer/).
 
-With the custom field column you can display any custom field values. It can show its default value but also handle it as an image or icon. Thsese types are added:
+= Admin Columns Pro =
 
-* Image thumbnails
-* Icons for Media Library items
-* Excerpt
-* Multiple Values
-* Numeric value ( this also works for sorting by meta_value_num )
-* Post Titles
-* Usernames
-* Checkmark Image ( for true or false values )
+Upgrade to **Admin Columns Pro** for sorting, filtering, inline editing and more. With Pro you can:
 
-= Sortable Custom Columns for all Screens =
+* **Sort** any column
+* **Filter content** with stackable smart filters
+* **Inline editing** – edit titles, custom fields, taxonomies and more directly from the list table
+* **Bulk editing** – update multiple items at once
+* **Conditional formatting** – color-code rows and cells based on rules
+* **Export to CSV**
+* **Import/export column sets** between sites or team members
+* **Save to PHP** for version-controlled column configurations
 
-All of the new columns will have support for sorting with the <a href="http://www.codepress.nl/plugins/codepress-admin-columns/sortorder-addon/">sorting addon</a>.
+Admin Columns Pro also provides deep integrations with popular plugins:
 
-By default WordPress let's you only sort by Title, Date, Comments and Author. This will make you be able to <strong>sort by ALL columns of ANY type</strong>. (columns that are added by other plugins are not supported)
+* **Advanced Custom Fields** – display and edit all field types
+* **WooCommerce** – product and order columns
+* **Yoast SEO** – SEO score and metadata columns
+* **Toolset Types** – custom fields and relationships
+* **Pods** – Pods fields and content types
 
-= Third party plugin support =
+Learn more about the additional features of Admin Columns Pro on our website:
 
-It will work nice with other plugins and support their additional custom columns. A few examples of plugins that are supported: WordPress SEO by Yoast (Robots Meta), Post Admin Shortcuts (Pin), WP Show IDs (ID) and User Access Manager (Access), Co-Authors Plus and Advanced Custom Fields.
+[Upgrade to Admin Columns Pro](https://www.admincolumns.com/admin-columns-pro/?utm_source=wordpressorg&utm_medium=readme)
 
-= Translations =
+= Supported content types =
 
-If you like to contrinute a language, please use <a href="https://www.transifex.com/projects/p/admin-columns/">Transifex</a>.
+Admin Columns works with the following WordPress admin screens:
 
-* Swedish (sv_SE) - Thanks to Fredrik Andersson
-* Danish (da_DK) - Thanks to Morten Dalgaard Johansen
-* German (de_DE) - Thanks to Uli
-* Polish (pl_PL) - Thanks to Bartosz
-* French (fr_FR) - Thanks to Alexandre Girard
+* Posts, Pages and Custom Post Types
+* Users
+* Media Library
+* Comments
+* Taxonomies (Pro)
 
-= Upcoming releases =
+= Custom field column =
 
-* We will post the upcoming features on <a href="http://www.codepresshq.com/wordpress-plugins/admin-columns/">our website</a>.
+Admin Columns allows you to display custom fields (post meta and user meta) directly in the admin list table.
 
-**Feedback**
+Supported field formats include:
 
-You can leave any <a href='http://www.codepresshq.com/support/'>requests or feedback</a>.
+* Color
+* Date
+* Images
+* Number
+* Text
+* URL
+* True/False
+* Relational: Posts, Users and Media
 
-**Related Links:**
+= Docs & Support =
 
-* http://www.codepresshq.com/wordpress-plugins/admin-columns/
+Is this your first time using Admin Columns? Check out our documentation and guides:
 
-== Installation ==
+[Documentation](https://docs.admincolumns.com)
+[Getting Started](https://docs.admincolumns.com/category/16-getting-started/)
+[Developer documentation](https://docs.admincolumns.com/category/75-developer/)
 
-1. Upload codepress-admin-columns to the /wp-content/plugins/ directory
-2. Activate Codepress Admin Columns through the 'Plugins' menu in WordPress
-3. Configure the plugin by going to the Admin Column settings that appears under the Settings menu.
+Need help? Please visit the Admin Columns [support forums](https://admincolumns.com/support/?utm_source=wordpressorg&utm_medium=readme).
+
+= Contribute =
+
+Admin Columns is open source and community-driven. There are several ways to contribute:
+
+* **Translate**: Help translate Admin Columns on [WordPress.org](https://translate.wordpress.org/projects/wp-plugins/codepress-admin-columns) or Pro translations on [Transifex](https://www.transifex.com/projects/p/admin-columns/)
+* **Report issues**: Found a bug? Report it on [GitHub](https://github.com/codepress/admin-columns)
+* **Suggest features**: Submit ideas to our [public roadmap](https://www.admincolumns.com/public-roadmap/)
 
 == Frequently Asked Questions ==
 
-= I have an idea for a great way to improve this plugin =
+= Is Admin Columns free? =
 
-Great! I'd love to hear from you.
-Leave your feedback at http://www.codepress.nl/plugins/codepress-admin-columns/feedback.
+Yes. The core plugin is free and includes column management for posts, pages, users, comments and media.
 
-= How can I change the thumbnail size of images? =
+Admin Columns Pro adds advanced features such as sorting, filtering, inline editing, bulk editing, conditional formatting and CSV export. [Learn more](https://www.admincolumns.com/admin-columns-pro/?utm_source=wordpressorg&utm_medium=readme).
 
-You can select a custom size for your custom field option from the Column options.
+= Can I display custom fields? =
 
-**my columns thumbnails still have the wrong size**
+Yes. Admin Columns lets you display custom fields for posts and users directly in the list table. Supported types include images, numbers, URLs, dates and more.
 
-If you want your already uploaded images to display the newly added size you will need to regenerate the thumbnail for them. Use this plugin to generate the newly added sized thumbnails: http://wordpress.org/extend/plugins/regenerate-thumbnails/.
+Admin Columns Pro also provides deep integrations with plugins such as Advanced Custom Fields, which adds support for all ACF field types.
 
-= How can I enable the use of Hidden Custom Fields? =
+= Does it work with WooCommerce, ACF and other plugins? =
 
-Go to settings tab and select the option to "show hidden custom fields".
-This will enable you to select your HIDDEN custom fields in de dropdown menu under "Custom Field:".
+Yes. Admin Columns works with most WordPress plugins out of the box. Admin Columns Pro provides dedicated integrations for WooCommerce, Advanced Custom Fields, Yoast SEO, Toolset Types, Pods and more.
 
-= How can I display a custom value in the Custom Fields Column? =
+= Can I sort or filter columns? =
 
-With this filter 'cac/column/meta/value' you can control what the value will be for any Custom Field Column.
+Sorting and filtering are available in **Admin Columns Pro**, so you can quickly find what you're looking for.
 
-Filter explained:
+= Can I edit content directly from the list table? =
 
-* **$value** is the original value which would otherwise be displayed
-* **$id** will return the ID of the object.
-* **$cac** will return the Admin Columns Storage object.
-*
-* **$cac->options->field** is the name of your custom field
-* **$cac->storage_model->key** will return either the posttype or if it is any other type it will return wp-comments, wp-links, wp-users, wp-media.
+Yes. **Admin Columns Pro** supports inline editing and bulk editing, so you can update titles, taxonomies, custom fields and more without leaving the list table.
 
-For example if you have a custom posttype 'demo' with a custom_field that is called 'city' and the result would be an integer '33'. You can change that integer '33' to Amsterdam.
+= How do I reset my column settings? =
 
-`
-<?php
-function my_custom_field_value( $value, $id, $cac ) {
+You can reset column settings from the column settings page by clicking "Restore columns" in the sidebar. This restores the default WordPress columns for that screen. See our [getting started guide](https://docs.admincolumns.com/category/16-getting-started/) for more details.
 
-	$post_type  	= 'demo';
-	$custom_field 	= 'city';
+= What filters and hooks can I use? =
 
-	// make sure we have the correct posttype and custom field
-	if ( $post_type == $cac->storage_model->key && $cac->options->field == $custom_field ) {
-
-		if ( '33' == $value )
-			$value = 'Amsterdam';
-
-		elseif ( '34' == $value )
-			$value = 'New York';
-	}
-	return $value;
-}
-add_filter( 'cac/column/meta/value', 'my_custom_field_value', 10, 5 );
-?>
-`
+Developers can extend Admin Columns using many actions and filters. You can find the full reference here: [Hooks & Filters](https://docs.admincolumns.com/article/15-hooks-and-filters/)
 
 == Screenshots ==
 
-1. Settings page for Post(type) columns.
-2. Posts Screen with the customized sortable columns.
-3. Settings page for the Media Library columns.
-4. Media Screen with the customized sortable columns.
-5. Settings page for Users columns.
-6. Users Screen with the customized sortable columns.
-7. Settings page showing the different displaying types for custom field.
-8. Posts Screen with custom fields.
+1. Configure your columns with a simple drag-and-drop interface. Add custom fields, featured images, taxonomies, and more - then reorder them exactly how you want.
+2. Transform your WordPress posts list into a clear content overview. View featured images, word count, reading time, and custom fields without opening a single post.
+3. Admin Columns works on any custom post type. Add columns for your custom fields and see all your data at a glance - no more opening records one by one.
+4. Admin Columns works across every WordPress screen. Enhance the Users list table with last login, post count, role, and more - and apply the same power to media, orders, and custom post types.
+5. Sort by any column and filter with smart conditions like "contains", "before", and "is greater than". Save filters as segments and share them with your team. Works on posts, pages, users, and custom post types. (Admin Columns Pro feature)
+6. Admin Columns Pro lets you edit posts, users, and custom fields directly from the list table. No more opening and closing individual edit screens. (Admin Columns Pro feature)
+
+== Installation ==
+
+= Automatic installation =
+
+1. **Visit** Plugins > Add New in your WordPress dashboard
+2. **Search** for "Admin Columns"
+3. **Install and Activate** Admin Columns from your Plugins page
+4. **Visit** Settings > Admin Columns to create your first column set
+
+= Manual installation =
+
+1. **Download** the plugin from [WordPress.org](https://wordpress.org/plugins/codepress-admin-columns/)
+2. **Upload** the `codepress-admin-columns` folder to `/wp-content/plugins/`
+3. **Activate** the plugin through the Plugins screen
+4. **Visit** Settings > Admin Columns to get started
+
+= After activation =
+
+Head to Settings > Admin Columns and start customizing your columns. Check out the [getting started guide](https://docs.admincolumns.com/category/16-getting-started/) for a walkthrough.
 
 == Changelog ==
 
+= 7.1.9 =
+Release Date: TBD
 
-= 2.0.2 =
-* [Fixed] Performance issue
-* [Added] Option to show/hide edit-button
-* [Fixed] Bug before/after-field not saving correctly
-* [Fixed] Bug with storage model trying to load repository (svn) files
-* [Fixed] Bug with tooltip
-* [Fixed] Bug with duplicate message in javascript
-* [Added] RTL support - thanks to Hassan
-* [Added] Arabic translation - thanks to Hassan
+* [Improved] Dates in columns now include a machine-readable date and time.
+* [Fixed] Columns without a set width ignored the widths WordPress and other plugins give them.
+* [Fixed] A comment's author URL could inject HTML into the Comments table.
+* [Fixed] The value modal could follow an unsafe link forged from a column's content.
 
-= 2.0.1 =
-* [Fixed] Bug which caused columns to not include properly
+= 7.1.8 =
+Release Date: October 27th, 2026
 
-= 2.0.0 =
-* [Notice] Database needs an update, make sure to backup first
-* [Changed] Sortorder licence is now an Pro Add-on
-* [Changed] Some filters and hooks have been changed, see online documentation
-* [Updated] Extensive refactoring of the code with improved API
-* [Updated] New UI with responsive design
-* [Updated] Hooks and filters has been replaced with one that follows the correct naming conventions with underscores.
-* [Updated] Columns menu will only display posttypes which have show_ui set to true
-* [Updated] Admin Columns will have a tabbed settings panel
-* [Added] Added settings page.
-* [Added] Added import/export capabilities
-* [Added] Column: Available_Sizes for media
-* [Added] Default sorting for Users, Comments, Media
-* [Added] Column: Parent for posts
-* [Added] Set your own excerpt length per column
-* [Added] Set your own image size per column
-* [Added] Restore settings per type
-* [Added] Column support for WooCommerce
-* [Added] Support for image headings by other plugin columns
-* [Added] Added edit/view-button for easy switching between overview screen and admin columns
-* [Added] Added capability manage_admin_columns to control which roles can set columns
-* [Removed] Column: Actions for comments
-* [Removed] Calling get_column_headers() interfered with storing columns
-* [Fixed] Issue: Sorting was not working when label contains the ':' character
-* [Addon] Added Pro add-on
-* [Addon] Pro add-on includes Sorting, Filtering and Import/Export
+* [Fixed] A comment's user agent could inject HTML into the Comments table.
 
-= 1.4.9 =
-* fixed bug: thirdparty columns that were previous loaded through load-edit.php will now use do_action( 'cpac-get-default-columns-{$type}' )
+= 7.1.7 =
+Release Date: October 6th, 2026
 
-= 1.4.8 =
-* [Fixed] Issue: removed acf posttype placed by Advaced Custom Fields from settings menu
-* [Fixed] Issue: removed bbPress posttypes topic, forum and reply from admin columns settings menu
-* [Fixed] Issue: license key could not activate properly
+* [Fixed] The value modal now sanitizes its content, like the table does.
+* [Fixed] PHP 8.4 and newer showed deprecation notices.
 
-= 1.4.7 =
-* [Upated] Ready for WP 3.5
-* [Added] support for custom fields for Media
-* [Added] color to the custom field types
-* [Fixed] default sorting for Post(types) and Media
-* [Fixed] problem with different date formats in custom fields. all dates will parsed by strtotime() now.
-* [Fixed] Issue: which could trigger a conflict when saving the setting on other plugins
-* [Fixed] Issue: when returning an admin class atrribute
-* [Improved] Perfomance on post count on user overview screen
+[See changelog for all versions](https://github.com/codepress/admin-columns/blob/main/changelog.txt).
 
-= 1.4.6.4 =
-* [Added] 'before more tag' column, which will show the content which is placed before the more-tag
-* [Fixed] Issue: file images will now also be displayed when they can not be resized.
-* [Fixed] Issue: the checkbox disappeared when resetting columns and resaving them.
-
-= 1.4.6.3 =
-
-* [Added] new custom field type: User by User ID
-* [Added] values to filter 'cpac_get_column_value_custom_field' for better control of the output
-* [Added] an example for above filter to FAQ section
-* [Fixed] Issue: where trash posts did not show with the sorting addon activated
-
-= 1.4.6.2 =
-
-* [Fixed] Issue: with a static function which could cause an error in some cases
-* [Added] filter to enable taxonomy filtering. add this to your functions.php to enable taxonomy filtering: `add_filter( 'cpac-remove-filtering-columns', '__return_false' );`
-
-= 1.4.6.1 =
-
-* [Fixed] Issue: for possible warning when using Custompress ( props to scottsalisbury for the fix! )
-* [Fixed] Issue: for sorting by postcount for users
-* [Added] 'Display Author As' column for post(types)
-* [Added] sorting support for 'Display Author As' column
-
-= 1.4.6 =
-
-* [Added] german language ( thanks to Uli )
-* [Added] danish language ( thanks to Morten Dalgaard Johansen )
-* [Added] filter for setting thumbnail size ( see FAQ on how to use it )
-* [Added] support for hidden custom fields ( see FAQ on how to enable this )
-* [Fixed] Issue: for WordPress SEO by Yoast Columns
-
-= 1.4.5.1 =
-
-* [Removed] taxonomy filtering ( will implement show/hide option )
-
-= 1.4.5 =
-
-* [Added] french language ( thanks to Alexandre Girard )
-* [Added] filtering by taxonomy ( only displays when column is used )
-* [Added] compatibility with woocommerce
-* [Added] Actions column for Media (delete, view etc.)
-* [Added] Actions column for Link (delete, view etc.)
-* [Added] Actions column for Comments (delete, view etc.)
-* [Added] Wordcount column for Comments
-* [Added] Filesize column for Media ( supports sorting )
-* [Added] default sorting for posts ( remembers your last sorting, only with addon )
-* [Added] default sorting for media ( remembers your last sorting, only with addon )
-* [Added] filters to the result output
-* [Fixed] Issue: value media meta column ID
-* [Fixed] Issue: with sorting users by postcount
-
-= 1.4.4 =
-
-* [Added] posts columns Last Modified and Comment count
-* [Added] media columns for EXIF and IPTC image data
-* [Added] custom fields columns to the Media Library
-* [Improved] given column values it's own class
-* [Added] bug fix for sorting bookmarks/links
-* [Fixed] possible php warning
-
-= 1.4.3 =
-
-* [Removed] taxonomy filtering
-
-= 1.4.2 =
-
-* [Fixed] Issue: for unexpected output in the column value
-* [Fixed] Issue: for better 3rd party plugin support
-* [Added] column for Comment status
-* [Added] column for Ping/Trackback status
-* [Added] column for Posts Actions (delete, view etc.)
-* [Added] column for Users Actions (delete, view etc.)
-* [Added] sorting taxonomies ( only on first one )
-* [Fixed] Issue: fix for sorting
-* [Added] taxonomy filtering
-
-= 1.4.1 =
-
-* [Added] polish translation, thanks to Bartosz.
-* [Upated] the license key validation proces to be complaint with WP rules
-* [Removed] non-breaking-space-character from column output
-
-= 1.4 =
-
-* [Added] support for comment columns
-* [Added] support for link columns
-* [Added] links to taxonomies
-* [Added] sorting user custom fields
-* [Added] sorting to links columns
-* [Added] user columns so you can see how many articles an author has published of a certain post type
-* [Added] Textual help
-* [Added] the option to specify column width
-* [Added] role column to all posts screens
-* [Added] posts status column to all posts screens
-* [Added] image path to media library
-* [Added] added apply_filters('cpac-get-post-types', $post_types) to filter out certain post types
-* [Added] option to enter license key for activating sorting on ALL columns
-* [Fixed] Issue: a php5 warning
-* [Fixed] Issue: a conflict with the Co-Authors plugin
-
-= 1.3 =
-
-* [Added] support for Media columns
-* [Added] Media columns: filename, width, height, dimensions, description, alt, caption and mime-type
-* [Added] date type to posts custom fields
-* [Added] title type to posts custom fields
-* [Improved] sorting has changed. when sorting; only results are shown which contain a value
-* [Improved] str_word_count is used for excerpts
-
-= 1.2.1 =
-
-* [Added] word count sorting
-* [Added] attachment count sorting
-* [Added] template name sorting
-* [Improved] styling changes
-* [Fixed] Issue: with sorting by slug
-* [Fixed] Issue: with sorting by attachment
-
-= 1.2 =
-
-* [Added] support for third party plugins
-* [Added] user custom fields
-* [Added] extra image check
-* [Fixed] Issue: with javascript (jquery) enqueue
-
-= 1.1.3 =
-
-* [Fixed] Issue: for WP3.3beta
-
-= 1.1.2 =
-
-* [Added] dutch translation
-
-= 1.1.1 =
-
-* [Fixed] Issue: path separator for require_once
-* [Added] word count column
-
-= 1.1 =
-
-* [Added] User Columns.
-* [Added] before / after text for custom fields
-* [Added] custom field type 'Numeric'.
-* [Added] custom field sortables.
-* [Fixed] domain path
-* [Fixed] settings link
-
-= 1.0 =
-
-* Initial release.
+== Upgrade Notice ==
